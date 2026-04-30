@@ -1,6 +1,5 @@
 # ScoreHud
 
-- [Home](Home.md)
 - [Installation](Installation.md)
 - [Configuration](Configuration.md)
 - [Tags](Tags.md)
